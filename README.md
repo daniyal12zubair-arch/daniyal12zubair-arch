@@ -5,7 +5,7 @@ I've always been a builder of things. Years across sales, sourcing, marketing an
 ### What I'm building
 
 - **[Rally](https://danial-zubair.vercel.app/rally/)**: a client growth workspace for agencies. Profit, a health score and the next best action for every client.
-- **[Quote check](https://danial-zubair.vercel.app/quote-check/)**: compare supplier quotes side by side, score them, and draft the negotiation email.
+- **[Tare](https://danial-zubair.vercel.app/quote-check/)**: compare supplier quotes side by side, score them, and draft the negotiation email.
 
 Both are prototypes running on sample data, and they keep improving.
 
